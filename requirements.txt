@@ -1,2 +1,5 @@
+
 Flask
 gunicorn
+azure-storage-blob
+psycopg[binary]
